@@ -41,5 +41,5 @@ write(fd, buf, 512);
 
 ```c
 char buf[512] = "yuri os is the best(?)";
-read(stdout, buf, 512);
+write(stdout, buf, 512);
 ```
